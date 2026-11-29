@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">843807968620-h9gdu16amnepsu6iji027thnfgqqf4gv.apps.googleusercontent.com</string>
+    <!-- TODO: Replace with your actual Firebase Web Client ID from Firebase Console -> Authentication -> Sign-in method -> Google -->
+    <string name="default_web_client_id" translatable="false">843807968620-placeholder.apps.googleusercontent.com</string>
+</resources>

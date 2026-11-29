@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "843807968620",
+    "firebase_url": "https://btvn1-tuan4-default-rtdb.firebaseio.com",
+    "project_id": "btvn1-tuan4",
+    "storage_bucket": "btvn1-tuan4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843807968620:android:715f3fad122d7e598f7749",
+        "android_client_info": {
+          "package_name": "com.example.btvn1tuan4"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "843807968620-h9gdu16amnepsu6iji027thnfgqqf4gv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTsvnTS0y_JzMXgwnNZxUtHsteDSYYPH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "843807968620-h9gdu16amnepsu6iji027thnfgqqf4gv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
